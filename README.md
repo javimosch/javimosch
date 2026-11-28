@@ -96,6 +96,12 @@ These are products, not parts of the map: their source is private and they cost 
 - **[comptoir](https://comptoir.intrane.fr)** — twelve UK and French tax calculators (stamp duty, take-home pay, capital gains, frais de notaire…), each one JSON call away
 - **[DevCrew](https://devcrew.intrane.fr)** — your AI dev team lives in your chat: five agents that scope, build, review and prove work inside Slack, Teams or Telegram; your code never leaves your infra *(waitlist)*
 
+## Experiments — docs public, code not yet
+
+- **[sosie](https://javimosch.github.io/sosie/)** — a RISC-V machine written in machin that boots Linux, keeps `/` in the browser and lets two tabs SSH into each other. Experimental, tested only in headless Chrome and Node. **Only the documentation is public for now:** no source code and no demo.
+
+---
+
 ## Connect
 
 [![X/Twitter](https://img.shields.io/badge/-javimosch-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/javimosch)
