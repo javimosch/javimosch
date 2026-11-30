@@ -35,6 +35,7 @@ The same map as [intrane.fr](https://intrane.fr): everything in this section is 
 - **[remotecmd-cli](https://github.com/javimosch/remotecmd-cli)** — [run a command on any machine you own](https://rcmd.intrane.fr): WebSocket relay, token auth, JSON out, fleet health checks. Self-host free, or €5/mo on the managed relay
 - **[mago](https://github.com/javimosch/mago)** — [cheap autonomous agents that run a company's backlog](https://mago.intrane.fr): an agent team takes your GitHub issues and ships pull requests. Stdlib-only Go, bring your own LLM harness · Apache-2.0
 - **[tau](https://github.com/javimosch/tau)** — agent-first AI CLI in Zig: a non-interactive reimplementation of pi with tool-calling, goal mode and sessions
+- **[cell](https://github.com/javimosch/cell)** — [a rootless namespace jail for semi-trusted commands](https://javimosch.github.io/cell/): pivot_root, seccomp, mediated egress with evidence, ~4ms per jail. One small binary, no root, no daemon. Semi-trusted, not hostile multi-tenant — the kernel is shared
 - **[machin-terminal](https://github.com/javimosch/machin-terminal)** — a terminal emulator in pure machin (hosts vim/htop/tmux)
 
 ### Own your data
