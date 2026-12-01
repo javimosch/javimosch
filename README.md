@@ -48,6 +48,7 @@ The same map as [intrane.fr](https://intrane.fr): everything in this section is 
 - **[machin-esetres](https://github.com/javimosch/machin-esetres)** — [a self-hosted S3 alternative](https://javimosch.github.io/machin-esetres/) with a real AWS SigV4 facade: `aws-cli`/`mc`/`rclone` point straight at it. One static binary, no MinIO, no Docker
 - **[machin-vault](https://github.com/javimosch/machin-vault)** — [backups you can verify and restore without the tool that wrote them](https://javimosch.github.io/machin-vault/): a JSON CLI an agent can drive, optional per-target age encryption. Experimental, unaudited
 - **[sealed](https://github.com/javimosch/sealed)** — [a small self-hosted secrets store with limited agent tokens](https://javimosch.github.io/sealed/): keeps keys out of chat transcripts and logs. Experimental, unaudited, and it does not stop a hostile agent
+- **[jana-photos](https://github.com/javimosch/jana-photos)** — [your photos on your own server](https://javimosch.github.io/jana-photos/): a web gallery and Jana Backups, an Android backup app. Early software, not yet tried with a real phone on the single-machine setup: keep your own backups.
 - **[blurd](https://github.com/javimosch/blurd)** — [face and plate redaction as a self-hosted API](https://blurd.intrane.fr): the original image is never stored, only the redacted bytes · AGPL-3.0
 
 ### Own your rails
