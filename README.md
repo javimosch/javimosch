@@ -78,7 +78,7 @@ The same map as [intrane.fr](https://intrane.fr): everything in this section is 
 - **[machin-herald](https://github.com/javimosch/machin-herald)** — [a scheduled report mailer](https://javimosch.github.io/machin-herald/): run a command, email its stdout. A pipe, not a framework
 - **[machin-feedback](https://github.com/javimosch/machin-feedback)** — an agent-first feedback relay: one inbox for every app's `feedback` command
 - **[codebase-size](https://github.com/javimosch/codebase-size)** — [measure and classify a codebase by LOC](https://hart.intrane.fr/a/machin-loc/multi-assistant), published as self-contained hart reports
-- **[rafale](https://github.com/javimosch/rafale)** — [aria2 for agents](https://javimosch.github.io/rafale/): segmented, resumable downloads that end in a checksum and print one JSON result. Young; one benchmark so far: within ~10% of aria2 on a fast link
+- **[rafale](https://github.com/javimosch/rafale)** — [aria2 for agents](https://javimosch.github.io/rafale/): segmented, resumable downloads that end in a checksum and print one JSON result. v1.0: works with AriaNg; within ~10% of aria2 in one benchmark
 
 ### For real places
 *The point of all of it: infrastructure serving people in a particular valley, association or workshop.*
