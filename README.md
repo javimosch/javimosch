@@ -38,6 +38,7 @@ The same map as [intrane.fr](https://intrane.fr): everything in this section is 
 - **[ahub](https://github.com/javimosch/agents-hub)** — [configured AI agents you call from the command line](https://javimosch.github.io/agents-hub/): threads, flows and schedules kept in [bkn](https://github.com/javimosch/bkn), any OpenAI-compatible model, standard-library Go. Early project with known safety gaps: command allow lists are not a sandbox, and jails (through cell) are opt-in
 - **[cell](https://github.com/javimosch/cell)** — [a rootless namespace jail for semi-trusted commands](https://javimosch.github.io/cell/): pivot_root, seccomp, mediated egress with evidence, ~4ms per jail. One small binary, no root, no daemon. Semi-trusted, not hostile multi-tenant — the kernel is shared
 - **[colony](https://github.com/javimosch/colony)** — [a lightweight orchestrator whose pods are cell jails](https://javimosch.github.io/colony/): replicas, probes, rolling updates and services, on one machine or across a few nodes. Early: not Kubernetes-compatible, no security review
+- **[matest](https://github.com/javimosch/matest)** — [a test runner for MFL, C, JavaScript and PHP](https://javimosch.github.io/matest/): one JSON verdict and a repro command per failure. About 16× faster than jest on trivial JS tests at equal parallelism; fewer features than jest. Experimental
 - **[machin-terminal](https://github.com/javimosch/machin-terminal)** — a terminal emulator in pure machin (hosts vim/htop/tmux)
 
 ### Own your data
