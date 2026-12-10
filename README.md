@@ -79,6 +79,8 @@ The same map as [intrane.fr](https://intrane.fr): everything in this section is 
 - **[machin-feedback](https://github.com/javimosch/machin-feedback)** — an agent-first feedback relay: one inbox for every app's `feedback` command
 - **[codebase-size](https://github.com/javimosch/codebase-size)** — [measure and classify a codebase by LOC](https://hart.intrane.fr/a/machin-loc/multi-assistant), published as self-contained hart reports
 - **[rafale](https://github.com/javimosch/rafale)** — [aria2 for agents](https://javimosch.github.io/rafale/): segmented, resumable downloads that end in a checksum and print one JSON result. v1.0: works with AriaNg; within ~10% of aria2 in one benchmark
+- **[OpenGrass](https://github.com/javimosch/opengrass)** — [free interactive grass for Godot 4](https://javimosch.github.io/opengrass/): wind, trails and ten grass types, from the makers of Open Ground. Experimental (0.1)
+- **[machin-texgen](https://github.com/javimosch/machin-texgen)** — [tiling PBR textures an agent can write](https://javimosch.github.io/machin-texgen/): a short text file renders the maps; seeds and edits are free. Experimental, Linux only so far
 
 ### For real places
 *The point of all of it: infrastructure serving people in a particular valley, association or workshop.*
