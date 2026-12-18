@@ -45,6 +45,7 @@ The same map as [intrane.fr](https://intrane.fr): everything in this section is 
 ### Own your data
 *Your records are a file you can copy, read and carry away.*
 
+- **[machin-365](https://github.com/javimosch/machin-365)** — [everyday desktop apps with your work on your own computer](https://javimosch.github.io/machin-365/): notes, tasks, chat and sheets, offline-first, sync optional. Every app is one binary with two faces — a GUI for you, a JSON CLI your agent can drive. Early: Linux only, install takes a few terminal commands
 - **[grange](https://github.com/javimosch/grange)** — [a document database built for agents](https://grange.intrane.fr): single binary, crash-safe WAL, O(1) aggregates, cold storage, an export endpoint that gives you everything
 - **[bkn](https://github.com/javimosch/bkn)** — [a backend core in one binary](https://bkn.intrane.fr/llms.txt): document store, encrypted KV, auth, files (local or S3), event log, cron and signed webhooks over embedded SQLite, driven by an agent-first CLI with no admin UI. Nine domains of an 85k-line Node backend (superbackend) ported onto it as ~1,700 lines of scripts
 - **[greffe](https://github.com/javimosch/greffe)** — [an append-only, signed register for associations and cooperatives](https://javimosch.github.io/greffe/): proof of authority on the machines the group already has, governance on-chain, no money, no mining — a node idles at ~5 MB. In production as the [public register](https://enbauges.fr/registre/ui) of a village [matériauthèque](https://enbauges.fr/materiautheque) in the Bauges
