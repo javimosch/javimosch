@@ -41,7 +41,7 @@ The same map as [intrane.fr](https://intrane.fr): everything in this section is 
 - **[matest](https://github.com/javimosch/matest)** — [a test runner for MFL, C, JavaScript and PHP](https://javimosch.github.io/matest/): one JSON verdict and a repro command per failure. About 16× faster than jest on trivial JS tests at equal parallelism; fewer features than jest. Experimental
 - **[jest-on-vitest](https://github.com/javimosch/jest-on-vitest)** — [run your existing jest suite on vitest](https://javimosch.github.io/jest-on-vitest/) without editing the tests or the jest config. Experimental: tried on one real suite, 98.5% of its passing tests passed there
 - **[machin-terminal](https://github.com/javimosch/machin-terminal)** — a terminal emulator in pure machin (hosts vim/htop/tmux)
-- **[machin-sunfish](https://github.com/javimosch/machin-sunfish)** — [a clean-room sunfish chess engine in MFL](https://javimosch.github.io/machin-sunfish/): exact semantic parity with the original, 1.14× faster than the Blood language's port, ~73× faster than python. GPL
+- **[machin-sunfish](https://github.com/javimosch/machin-sunfish)** — [a clean-room sunfish chess engine in MFL](https://javimosch.github.io/machin-sunfish/): exact semantic parity at depths 4 and 7, tie with the Blood language's port in short bursts, 6-12% faster in sustained play, ~60× faster than python. GPL
 
 ### Own your data
 *Your records are a file you can copy, read and carry away.*
