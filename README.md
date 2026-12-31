@@ -42,6 +42,7 @@ The same map as [intrane.fr](https://intrane.fr): everything in this section is 
 - **[jest-on-vitest](https://github.com/javimosch/jest-on-vitest)** — [run your existing jest suite on vitest](https://javimosch.github.io/jest-on-vitest/) without editing the tests or the jest config. Experimental: tried on one real suite, 98.5% of its passing tests passed there
 - **[machin-terminal](https://github.com/javimosch/machin-terminal)** — a terminal emulator in pure machin (hosts vim/htop/tmux)
 - **[machin-sunfish](https://github.com/javimosch/machin-sunfish)** — [a clean-room sunfish chess engine in MFL](https://javimosch.github.io/machin-sunfish/): exact semantic parity at depths 4 and 7. Short bursts: tie with the Blood language's port at depth 7, ~8% slower at depth 5; sustained play: 7-12% faster. ~60× faster than python. GPL
+- **[machin-batatui](https://github.com/javimosch/machin-batatui)** — [ratatui v0.30.2 rendering semantics ported to MFL](https://javimosch.github.io/machin-batatui/) (MIT, independent of Blood's batatui source): byte-exact frames on every benchmark shape and stress sizes to 300×100. Races Blood's batatui: **wins 15/16 shapes (1.37×–10.5×), loses paragraph at 80×24 (0.75×)** — faster than the Rust original everywhere. MIT
 
 ### Own your data
 *Your records are a file you can copy, read and carry away.*
